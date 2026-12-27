@@ -13,11 +13,17 @@
 <a href="mailto:yossufsameh57@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" />
 </a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+<a href="https://www.linkedin.com/in/youssef-sameh-salah">
 <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" />
 </a>
 <a href="https://github.com/Someone25566">
 <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+<a href="https://youssefsalah.pythonanywhere.com/">
+<img src="https://img.shields.io/badge/PORTFOLIO-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" />
+</a>
+<a href="https://www.instagram.com/9xc_xv">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=FFFFFF" />
 </a>
 
 <br/><br/>
@@ -288,6 +294,18 @@ A collection of development experiments, creative systems, and technical explora
 
 <a href="https://github.com/Someone25566">
 <img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20WORK-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/youssef-sameh-salah">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://youssefsalah.pythonanywhere.com/">
+<img src="https://img.shields.io/badge/PORTFOLIO-SEE%20THE%20WORK-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://www.instagram.com/9xc_xv">
+<img src="https://img.shields.io/badge/INSTAGRAM-9XC__XV-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
 <br/><br/>
