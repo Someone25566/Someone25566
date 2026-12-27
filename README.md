@@ -317,4 +317,3 @@ A collection of development experiments, creative systems, and technical explora
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:10264D,100:05080F&height=120&section=footer" width="100%" />
 
 </div>
-```
